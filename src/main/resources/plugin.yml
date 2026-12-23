@@ -6,7 +6,7 @@ softdepend: [PlaceholderAPI]
 commands:
   nexoadder:
     aliases: [na]
-    usage: /na <give|import|scan|menu|list|emojis|sound|reload>
+    usage: /na <give|import|scan|bedrock|menu|list|emojis|sound|reload>
     permission: nexoadder.admin
 permissions:
   nexoadder.admin:

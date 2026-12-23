@@ -7,5 +7,6 @@ pack:
     enabled: false
     address: ""   # public IP or domain players can reach
     port: 8163
-# Update the look of items players already own from ItemsAdder. Test on a copy first.
+# Update the look of items players already own from ItemsAdder.
+# WARNING: this edits their items and there is no undo. Back up and test on a copy first.
 convert-old-items: false

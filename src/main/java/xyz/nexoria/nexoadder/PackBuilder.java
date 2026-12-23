@@ -25,7 +25,8 @@ final class PackBuilder {
             Map<Integer, String> blocks = new HashMap<>();
             Set<String> done = new HashSet<>();
             for (String id : items.getKeys(false)) {
-                File texture = new File(data, "textures/" + items.getString(id + ".texture", id + ".png"));
+                String file = items.getString(id + ".texture", id);
+                File texture = new File(data, "textures/" + (file.endsWith(".png") ? file : file + ".png"));
                 if (!id.matches("[a-z0-9_]+") || !texture.isFile()) continue;
                 String base = "assets/" + ns + "/";
                 if (items.contains(id + ".block")) {

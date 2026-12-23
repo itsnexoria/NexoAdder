@@ -250,6 +250,17 @@ public final class NexoAdder extends JavaPlugin implements Listener {
                     sender.sendMessage("Scan failed, see console.");
                 }
             }
+            case "bedrock" -> {
+                try {
+                    Bedrock bedrock = new Bedrock();
+                    bedrock.build(getDataFolder(), items);
+                    sender.sendMessage("Bedrock: " + bedrock.count + " items written to plugins/NexoAdder/bedrock, "
+                            + bedrock.needIcons.size() + " need drawn icons (needs-icons.txt).");
+                } catch (Exception e) {
+                    getLogger().log(java.util.logging.Level.SEVERE, "Bedrock build failed", e);
+                    sender.sendMessage("Bedrock build failed, see console.");
+                }
+            }
             case "menu" -> {
                 if (sender instanceof Player p) Extras.openMenu(this, p, 0);
             }
@@ -362,7 +373,7 @@ public final class NexoAdder extends JavaPlugin implements Listener {
     @Override
     public List<String> onTabComplete(CommandSender sender, Command cmd, String label, String[] args) {
         List<String> options = switch (args.length) {
-            case 1 -> List.of("give", "import", "scan", "menu", "list", "emojis", "sound", "reload");
+            case 1 -> List.of("give", "import", "scan", "bedrock", "menu", "list", "emojis", "sound", "reload");
             case 3 -> args[0].equals("give") ? List.copyOf(items.keySet()) : List.of();
             default -> null;
         };

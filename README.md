@@ -33,10 +33,21 @@ To test: an old sword, a bow (draw it), worn armour, a rank icon and a GUI.
 ### What does not carry over
 - Placed furniture, custom blocks and crops
 - Item permissions, HUDs, emotes, custom mobs
-- Custom durability wear on old items may be lost
+- Custom durability on old items is estimated from vanilla wear; check a used item
 - Items on the ground convert when picked up
 
 Old items are matched by material and custom model data. Another plugin using the same pair would be converted too.
+
+## Bedrock players (Geyser)
+
+1. Run `/na import`, then `/na bedrock`.
+2. Copy `plugins/NexoAdder/bedrock/geyser_mappings.json` into Geyser's `custom_mappings/` folder and `nexoadder.mcpack` into its `packs/` folder. Geyser on Velocity uses `plugins/Geyser-Velocity/`.
+3. Set `enable-custom-content: true` in Geyser's config and restart it.
+4. Repeat after items change.
+
+3D models show a flat stand-in. To give one a proper icon, put a PNG at `plugins/NexoAdder/bedrock-icons/<namespace>/<id>.png` (names are listed in `bedrock/needs-icons.txt`) and run `/na bedrock` again.
+
+Not supported for Bedrock yet: 3D held models, worn armour textures, rank icons, custom GUIs, and draw or cast animations.
 
 ## plugins/NexoAdder/config.yml
 
@@ -85,6 +96,7 @@ Add entries under `items:`, using lowercase ids. Updates never overwrite this fi
 | `glow`, `unbreakable`, `hat` | `true` or `false` |
 | `max-stack` | 1 to 99 |
 | `durability` | Maximum durability |
+| `attributes` | Bonuses by slot: `{mainhand: {attack_damage: 8, attack_speed: -2.4}, head: {armor: 3}}` |
 | `food` | `{nutrition: 6, saturation: 6, always: false}` |
 | `armor` | Set name; needs `textures/armor/<set>.png` and `<set>_leggings.png` |
 | `recipe` | `type: shaped` (`shape`, `ingredients`), `shapeless` (`ingredients` list) or `furnace` (`input`, `time`, `xp`) |

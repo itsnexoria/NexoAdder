@@ -13,10 +13,11 @@ final class PackHost {
     private final HttpServer server;
 
     PackHost(File pack, int port) throws IOException {
+        // Read once: matches the hash sent to players, and downloads share one copy
+        byte[] bytes = Files.readAllBytes(pack.toPath());
         server = HttpServer.create(new InetSocketAddress(port), 0);
         server.createContext("/pack.zip", exchange -> {
             try (exchange) {
-                byte[] bytes = Files.readAllBytes(pack.toPath());
                 exchange.getResponseHeaders().set("Content-Type", "application/zip");
                 exchange.sendResponseHeaders(200, bytes.length);
                 exchange.getResponseBody().write(bytes);
