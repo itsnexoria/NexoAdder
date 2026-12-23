@@ -1,0 +1,5 @@
+emojis:
+  ruby:
+    texture: ruby.png
+    height: 9
+    ascent: 8

@@ -1,0 +1,13 @@
+name: NexoAdder
+version: 0.1.0
+main: xyz.nexoria.nexoadder.NexoAdder
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+commands:
+  nexoadder:
+    aliases: [na]
+    usage: /na <give|import|scan|menu|list|emojis|sound|reload>
+    permission: nexoadder.admin
+permissions:
+  nexoadder.admin:
+    default: op

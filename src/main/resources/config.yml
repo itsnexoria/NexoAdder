@@ -1,0 +1,11 @@
+namespace: nexoadder
+pack:
+  # Direct download URL of generated/pack.zip. Empty = don't send.
+  url: ""
+  # Built-in pack host (used when url is empty)
+  host:
+    enabled: false
+    address: ""   # public IP or domain players can reach
+    port: 8163
+# Update the look of items players already own from ItemsAdder. Test on a copy first.
+convert-old-items: false

@@ -1,0 +1,6 @@
+
+# Build artifacts
+target/
+velocity/target/
+*.jar
+*.class

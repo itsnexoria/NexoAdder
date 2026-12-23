@@ -1,0 +1,67 @@
+# Examples only. To use one, uncomment it and move it under "items:".
+items: {}
+
+#   ruby:
+#     name: "<red>Ruby"
+#     material: PAPER
+#     texture: ruby.png
+#   ruby_sword:
+#     name: "<red>Ruby Sword"
+#     material: DIAMOND_SWORD
+#     texture: ruby.png
+#     handheld: true
+#     recipe:
+#       shape: ["R", "R", "S"]
+#       ingredients:
+#         R: nexoadder:ruby
+#         S: STICK
+#   ruby_block:
+#     name: "<red>Ruby Block"
+#     material: NOTE_BLOCK
+#     texture: ruby_block.png
+#     block: 0
+#   ruby_apple:
+#     name: "<red>Ruby Apple"
+#     material: PAPER
+#     texture: ruby.png
+#     glow: true
+#     lore: ["<gray>Shiny and edible"]
+#     food: {nutrition: 6, saturation: 6, always: true}
+#     recipe:
+#       type: shapeless
+#       ingredients: [nexoadder:ruby, APPLE]
+#   ruby_chair:
+#     name: "<red>Ruby Chair"
+#     material: PAPER
+#     texture: ruby.png
+#     furniture: true
+#     solid: false
+#     seat: 0.3
+#   ruby_ore:
+#     name: "<red>Ruby Ore"
+#     material: NOTE_BLOCK
+#     texture: ruby_ore.png
+#     block: 1
+#     tool: PICKAXE
+#     drops: {item: "nexoadder:ruby", min: 1, max: 3, xp: 3}
+#     ore: {world: world, veins: 6, size: 4, min-y: -32, max-y: 32}
+#   ruby_helmet:
+#     name: "<red>Ruby Helmet"
+#     material: DIAMOND_HELMET
+#     texture: ruby.png
+#     armor: ruby
+#   ruby_chestplate:
+#     name: "<red>Ruby Chestplate"
+#     material: DIAMOND_CHESTPLATE
+#     texture: ruby.png
+#     armor: ruby
+#   ruby_leggings:
+#     name: "<red>Ruby Leggings"
+#     material: DIAMOND_LEGGINGS
+#     texture: ruby.png
+#     armor: ruby
+#   ruby_boots:
+#     name: "<red>Ruby Boots"
+#     material: DIAMOND_BOOTS
+#     texture: ruby.png
+#     armor: ruby
